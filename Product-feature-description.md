@@ -11,7 +11,7 @@ There are 3 fields in the Open dialog Box.
 | Field Name    | Description   | 
 | ------------- |-------------| 
 | Look In       | Displays the navigation path of file or folder. |
-| col 2 is      | Enables user to type the name of file to be searched and opened from the selected location on the disk.|   
-| zebra stripes | Enables user to enter file name to be opened. Any one of the following methods can be used to enter the name of file.|   
+| Search Box      | Enables user to type the name of file to be searched and opened from the selected location on the disk.|   
+| File Name | Enables user to enter file name to be opened. Any one of the following methods can be used to enter the name of file.|   
 
 
